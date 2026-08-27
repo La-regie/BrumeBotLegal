@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conditions d'Utilisation — BrumeBot</title>
+<meta name="description" content="Conditions d'Utilisation du bot Discord BrumeBot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#E9EEF2; --surface:#F5F8FA; --ink:#26323C; --muted:#647383;
+    --accent:#3F7D93; --accent-soft:#4F8296; --line:#D3DCE3; --maxw:680px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#0E151C; --surface:#151E27; --ink:#CAD4DD; --muted:#7C8B99;
+      --accent:#8FBACB; --accent-soft:#7FB0C2; --line:#233240;
+    }
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased;
+    position:relative; overflow-x:hidden;
+  }
+  .fog{
+    position:fixed; inset:0 0 auto 0; height:340px; pointer-events:none; z-index:0;
+    background:
+      radial-gradient(60% 120px at 20% 0%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%),
+      radial-gradient(50% 140px at 75% 10%, color-mix(in srgb, var(--accent-soft) 16%, transparent), transparent 72%);
+    filter:blur(6px);
+  }
+  main{position:relative; z-index:1; max-width:var(--maxw); margin:0 auto; padding:88px 24px 96px;}
+  .eyebrow{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:600; margin:0 0 18px;}
+  h1{font-family:"Fraunces", Georgia, "Times New Roman", serif; font-weight:560; font-size:clamp(32px,6vw,44px); line-height:1.1; letter-spacing:-.01em; margin:0 0 12px;}
+  .updated{color:var(--muted); font-size:14px; margin:0 0 40px;}
+  .lede{font-size:18px; margin:0 0 36px;}
+  ol.clauses{list-style:none; counter-reset:c; margin:0; padding:0;}
+  ol.clauses > li{counter-increment:c; position:relative; padding:0 0 24px 44px; margin:0;}
+  ol.clauses > li::before{
+    content:counter(c,decimal-leading-zero); position:absolute; left:0; top:2px;
+    font-family:"Fraunces", Georgia, serif; font-size:15px; color:var(--accent); font-weight:600; font-variant-numeric:tabular-nums;
+  }
+  .term{font-weight:600;}
+  hr.rule{border:0; border-top:1px solid var(--line); margin:40px 0;}
+  footer{color:var(--muted); font-size:14px; display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center;}
+  footer .mark{font-family:"Fraunces", Georgia, serif; font-weight:560; color:var(--ink);}
+  footer a{color:var(--accent); text-decoration:none; border-bottom:1px solid color-mix(in srgb,var(--accent) 40%, transparent);}
+  footer a:hover{border-bottom-color:var(--accent);}
+  a:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:2px;}
+  @media (max-width:520px){ main{padding:64px 20px 72px;} body{font-size:16px;} }
+</style>
+</head>
+<body>
+  <div class="fog" aria-hidden="true"></div>
+  <main>
+    <p class="eyebrow">BrumeBot · Document légal</p>
+    <h1>Conditions d'Utilisation</h1>
+    <p class="updated">Dernière mise à jour : 27 août 2026</p>
+
+    <p class="lede">En ajoutant BrumeBot à un serveur Discord ou en utilisant ses commandes, vous acceptez les présentes conditions.</p>
+
+    <ol class="clauses">
+      <li><span class="term">Service.</span> BrumeBot est un bot Discord fourni gratuitement, « en l'état », sans garantie de disponibilité ni d'absence de bugs.</li>
+      <li><span class="term">Utilisation acceptable.</span> Vous vous engagez à ne pas utiliser BrumeBot pour enfreindre les Conditions d'Utilisation de Discord, ni à des fins abusives, illégales ou visant à perturber le service.</li>
+      <li><span class="term">Disponibilité.</span> Le service peut être modifié, suspendu ou arrêté à tout moment, sans préavis.</li>
+      <li><span class="term">Responsabilité.</span> L'auteur ne saurait être tenu responsable de tout dommage direct ou indirect lié à l'utilisation de BrumeBot.</li>
+      <li><span class="term">Modifications.</span> Ces conditions peuvent évoluer ; la version en vigueur est celle publiée à cette adresse.</li>
+      <li><span class="term">Contact.</span> Pour toute question : la.regi@proton.me.</li>
+    </ol>
+
+    <hr class="rule">
+    <footer>
+      <span class="mark">BrumeBot</span>
+      <a href="privacy.html">Politique de confidentialité</a>
+    </footer>
+  </main>
+</body>
+</html>
